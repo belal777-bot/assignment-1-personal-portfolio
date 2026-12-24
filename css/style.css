@@ -1,0 +1,311 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #f4f7fc;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* My Section 1 Header */
+
+.section1 {
+  background-color: rgb(18, 49, 148);
+  color: white;
+  width: 90%;
+  height: auto;
+  text-align: center;
+  margin: 20px auto;
+  border-radius: 20px;
+  padding: 30px 0;
+  overflow: hidden;
+}
+
+.section1 p {
+  color: #c9d9e6;
+  margin: 15px 0 25px;
+}
+
+.section1 .container1 .link a {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: white;
+  text-decoration: none;
+  padding: 10px 10px;
+  border-radius: 20px;
+  font-size: 15px;
+  margin: 0 4px;
+}
+
+.container1 {
+  width: 100%;
+  margin: auto;
+}
+
+/* My Section 2 About Me */
+
+.section2 {
+  background-color: white;
+  width: 90%;
+  margin: 20px auto;
+  border-radius: 20px;
+  padding: 30px;
+  overflow: hidden;
+}
+
+.section2 .container2 h2 {
+  color: rgb(40, 49, 148);
+  text-align: left;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.section2 .container2 .item {
+  overflow: hidden;
+}
+
+.section2 .container2 .item .left {
+  width: 25%;
+  float: left;
+  text-align: center;
+}
+
+.section2 .container2 .item .left img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.section2 .container2 .item .right {
+  width: 75%;
+  float: right;
+}
+
+.section2 .container2 .item .right p {
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.section2 .container2 .item .right p span {
+  color: mediumblue;
+  font-weight: bolder;
+}
+
+.section2 .container2 .item .right .button {
+  background-color: rgb(15, 49, 148);
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 10px;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-size: larger;
+}
+
+.container2 {
+  width: 100%;
+  margin: auto;
+}
+
+/* My Section 3 My Skills */
+
+.section3 {
+  background-color: white;
+  width: 90%;
+  margin: auto;
+  padding: 15px 0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.section3 .container3 h2 {
+  color: rgb(40, 49, 148);
+  padding: 0 10px;
+  margin: 10px 10px;
+}
+
+.section3 .container3 p {
+  padding: 0 10px;
+  margin: 10px 10px;
+}
+
+.section3 .container3 .language {
+  width: 100%;
+  margin-top: 20px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.section3 .container3 .lang {
+  background-color: #f4f7fc;
+  float: left;
+  width: 23%;
+  margin: 0 1%;
+  text-align: left;
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 140px;
+}
+.section3 .container3 .lang h3 {
+  color: dodgerblue;
+  text-align: left;
+  margin: 0 0 8px 0;
+  padding: 0;
+}
+
+.section3 .container3 .lang p {
+  margin: 0;
+  padding: 0;
+  font-size: larger;
+  line-height: 1.6;
+}
+
+.container3 {
+  width: 100%;
+  margin: auto;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+/* My Section 4 Experience */
+
+.section4 {
+  width: 90%;
+  margin: auto;
+  padding: 40px 0;
+
+}
+
+.container4 {
+  width: 100%;
+  margin: auto;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.section4 .container4 h2 {
+  color: rgb(40, 49, 148);
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.job {
+  background-color: #f4f7fc;
+  border-left: 4px solid dodgerblue;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.job img {
+  float: left;
+  width: 50px;
+  height: 50px;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 5px;
+  margin-right: 15px;
+}
+
+.section4 .container4 .job .job-info {
+  float: left;
+}
+
+.job-info h3 {
+  font-size: 17px;
+  margin: 6px 0;
+}
+
+.section4 .container4 .job .job-info .company {
+  color: dodgerblue;
+  font-size: 15px;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.section4 .container4 .job .job-info .date {
+  color: #777;
+  font-size: 13px ;
+  margin: 6px 0;
+}
+
+.section4 .container4 .job p {
+  clear: both;
+  padding-top: 12px;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* My Section 5 Contact Me */
+
+.section5 {
+  background-color: rgb(18 49 148);
+  color: #fff;
+  width: 90%;
+  margin: auto;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.section5 .container5 h2 {
+  color: #fff;
+  margin: 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba( 255, 255 , 255 , 0.3 );
+}
+
+.section5 .container5 p {
+  color: #d6e6f2;
+  margin: 20px 0;
+}
+
+.section5 .container5 .links a {
+  background-color: rgba( 255, 255 , 255 , 0.15 );
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 10px 17px;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+
+.container5 {
+  width: 100%;
+  margin: auto;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+
+/* footer */
+
+.footer {
+  background-color: rgb(11, 33, 104);
+  color: #fff;
+  width: 90%;
+  margin: auto;
+  border-radius: 20px;
+}
+
+.footer .cont-footer p {
+  text-align: center;
+  padding: 30px;
+}
+
+.cont-footer {
+  width: 100%;
+  margin: auto;
+}
+
+.footer .cont-footer p span {
+  color: dodgerblue;
+}
+
+
+
